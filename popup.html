@@ -1,0 +1,51 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Replical</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <div class="brand">
+          <div class="logo">R</div>
+          <div>
+            <p class="eyebrow">Replical</p>
+            <h1>Atajos inteligentes</h1>
+          </div>
+        </div>
+        <input id="search" type="search" placeholder="Buscar..." />
+      </header>
+
+      <section class="list" id="list"></section>
+
+      <section class="editor">
+        <div class="editor-title">
+          <h2 id="formTitle">Crear template</h2>
+          <div class="editor-actions">
+            <button id="import" class="ghost">Importar</button>
+            <button id="export" class="ghost">Exportar</button>
+            <button id="clear" class="ghost">Limpiar</button>
+          </div>
+        </div>
+        <input id="importFile" type="file" accept="application/json" hidden />
+        <form id="form">
+          <label>
+            Atajo
+            <input id="trigger" type="text" placeholder="#mail" autocomplete="off" />
+          </label>
+          <label>
+            Texto
+            <textarea id="text" rows="3" placeholder="marianopivdori93@gmail.com"></textarea>
+          </label>
+          <p id="error" class="error" hidden></p>
+          <button type="submit" class="primary" id="save">Guardar</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
